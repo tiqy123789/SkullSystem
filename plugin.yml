@@ -1,0 +1,13 @@
+name: SoPhepSystem
+version: 1.0.0
+main: vn.minecraft.sophep.SoPhepPlugin
+api-version: '1.20'
+commands:
+  sophep:
+    description: Quan ly vat pham So Phep va An Ky
+    usage: /sophep <give|an|reload>
+    permission: sophep.admin
+permissions:
+  sophep.admin:
+    description: Quyen quan tri SoPhepSystem
+    default: op

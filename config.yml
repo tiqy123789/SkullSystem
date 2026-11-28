@@ -1,0 +1,51 @@
+# ==========================================
+# CẤU HÌNH HỆ THỐNG SỌ PHÉP & ẤN KÝ
+# ==========================================
+
+settings:
+  # Khoảng thời gian quét lại Hotbar (20 ticks = 1 giây) để đảm bảo không bao giờ lỗi chỉ số
+  check-interval-ticks: 10
+  # Thông báo ActionBar khi kích hoạt Sọ (để trống "" nếu muốn tắt)
+  activate-actionbar: "&7[&e✦&7] Đang kích hoạt: %skull_name%"
+
+# Danh sách các loại Ấn có thể khảm vào Sọ
+seals:
+  hoa_an:
+    item-material: BLAZE_POWDER
+    custom-model-data: 1001
+    item-name: "&6&lHỎA ẤN"
+    item-lore:
+      - "&7Cầm viên ấn này và click vào &fSọ Phép"
+      - "&7có &8< Ô lửa trống > &7để khảm!"
+      - ""
+      - "&cChỉ số cộng thêm khi khảm:"
+      - "&7+1 Sát Thương"
+      - "&7+2% Tốc Độ Đánh"
+    # Dòng hiển thị trên Sọ sau khi khảm thành công
+    socket-display: "&e(♨☽ &6&lHỎA ẤN &e♨☽"
+    bonus-stats:
+      damage: 1.0
+      attack-speed-percent: 2.0
+      hearts: 0.0
+      armor: 0.0
+
+# Danh sách các loại Sọ Phép
+skulls:
+  sothuong1:
+    material: PLAYER_HEAD
+    # Tùy chọn: dán chuỗi Base64 texture đầu lâu hoặc dùng custom-model-data
+    skull-texture: ""
+    custom-model-data: 2001
+    name: "&7Sọ phép bị vỡ"
+    tier-line: "&7✦ ✦ ✦ &f&lTHƯỜNG &7✦ ✦ ✦"
+    sub-name: "&7* Sọ phép bị vỡ"
+    tag-id: "#sothuong1"
+    # Có mở khe khảm Ấn hay không
+    has-socket: true
+    empty-socket-text: "&8< Ô lửa trống >"
+    # Chỉ số cơ bản (1.5 Tim = 3.0 Máu)
+    stats:
+      damage: 3.0
+      attack-speed-percent: 3.0
+      hearts: 1.5
+      armor: 1.0
